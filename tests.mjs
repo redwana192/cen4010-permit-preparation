@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {evaluate,reviewRecord,revision} from './engine.mjs';
+const p={name:'Sample',address:'Synthetic address',contractor:'Demo',jurisdiction:'Fort Lauderdale',permitType:'Residential re-roof',ownerBuilder:'no'};
+test('unsupported jurisdiction blocked',()=>assert.equal(evaluate({...p,jurisdiction:'Other'}).blocked,true));
+test('unsupported permit type blocked',()=>assert.equal(evaluate({...p,permitType:'Other'}).blocked,true));
+test('missing deciding attribute stays indeterminate',()=>assert.equal(evaluate({...p,ownerBuilder:''}).items[3].status,'Indeterminate'));
+test('conditional supporting item applies only when selected',()=>{assert.equal(evaluate({...p,ownerBuilder:'yes'}).items[3].status,'Missing');assert.equal(evaluate(p).items[3].status,'Not applicable');});
+test('document presence never grants human review',()=>{const r=evaluate(p,{R1:{name:'sample.pdf'}});assert.equal(r.items[0].status,'Attached');assert.equal(r.reviewable,false);});
+test('missing input prevents completion',()=>{const d={R1:{},R2:{},R3:{}},rev={R1:reviewRecord('Student'),R2:reviewRecord('Student'),R3:reviewRecord('Student')};assert.equal(evaluate({...p,address:''},d,rev).reviewable,false);});
+test('all applicable items require human review',()=>{const d={R1:{},R2:{},R3:{}},rev={R1:reviewRecord('Student'),R2:reviewRecord('Student'),R3:reviewRecord('Student')};assert.equal(evaluate(p,d,rev).reviewable,true);delete rev.R2;assert.equal(evaluate(p,d,rev).reviewable,false);});
+test('empty reviewer rejected',()=>assert.throws(()=>reviewRecord('  ')));
+test('review event records actor and timestamp',()=>{const r=reviewRecord(' Student ');assert.equal(r.reviewer,'Student');assert.ok(!isNaN(Date.parse(r.time)));});
+test('every item carries fixture revision',()=>assert.ok(evaluate(p).items.every(i=>i.revision===revision)));
+test('malformed review cannot complete an attached item',()=>{assert.equal(evaluate(p,{R1:{}},{R1:{reviewer:'',time:new Date().toISOString()}}).items[0].status,'Attached');assert.equal(evaluate(p,{R1:{}},{R1:{reviewer:'Student',time:'invalid'}}).items[0].status,'Attached');});
