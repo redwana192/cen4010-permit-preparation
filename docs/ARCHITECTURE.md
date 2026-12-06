@@ -34,3 +34,32 @@ Candidate evidence becomes associated only after an explicit confirmation. A cor
 ## Failure containment
 
 Wrong scope blocks generation; unknown cost/value stays indeterminate; stale or changed source snapshots block review completion; missing associations stay missing; an ambiguous model may abstain; explicit document/intake fact mismatches become conflicts; oversized/malformed imports fail; model-like instructions in text are inert data. No network execution tool exists in the pipeline.
+
+## Canonical component diagram and mapping
+
+Reference: [course Guide to Canonical Architectures, pattern (1)](https://docs.google.com/document/d/1YPvpd1zmoCBtUJF3rHOzhIo6IFO-DXEguBZGuORa8NY).
+
+```mermaid
+flowchart TD
+  I["Document ingestion: browser text / import"] --> D["Document store: texts and metadata"]
+  D --> X["AI extraction adaptation: local classifier"]
+  C["Operating context: scope and source revisions"] --> X
+  X --> F["Knowledge / fact store: candidates and associations"]
+  F --> V["Validation: provenance, rules, gaps and conflicts"]
+  V --> H["Human review workbench"]
+  H -->|Corrections| F
+  H --> R["Report service adaptation: HTML and JSON"]
+  R --> A["Authorized human: final acceptance / external action"]
+```
+
+| Canonical element | Concrete responsibility / adaptation |
+| --- | --- |
+| API / CLI Ingestion | Browser file/text ingestion and JSON import (`app.mjs`) |
+| Document Store | Document IDs, text and metadata in browser case state and localStorage |
+| GenAI Extraction Service | Local Naive Bayes classification (`model.mjs`); no generative extraction |
+| Knowledge / Fact Store | Project facts, source references, model candidates and confirmed associations in separate state fields |
+| Human Review Workbench | Confirmation, corrections with reasons, review and invalidation (`app.mjs`, `engine.mjs`) |
+| GenAI Report Service | Deterministic summary and HTML/JSON export; unresolved states stay visible |
+| Authorized Reviewer / Decision Maker | Human final acceptance; local names are self-declared, not organizational authentication |
+
+The Case and Workflow pattern is secondary and partial: no queue, deadline/SLA monitor, shared ownership or GenAI next-step planner is implemented. Components above are logical modules, not separately deployed services. See [instructor feedback response](FEEDBACK_RESPONSE.md) for the architecture correction and baseline scope changes.

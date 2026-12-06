@@ -99,3 +99,5 @@ The older root-level Checkpoint 2 report is historical. The **final report linke
 ## Contributing and license
 
 [MIT License](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Do not contribute private permit records or secrets. AI assistance and verification work are recorded in [docs/AI_ASSISTANCE.md](docs/AI_ASSISTANCE.md).
+
+Instructor feedback is addressed in [docs/FEEDBACK_RESPONSE.md](docs/FEEDBACK_RESPONSE.md); the revised report and [architecture diagram](docs/ARCHITECTURE.md#canonical-component-diagram-and-mapping) explicitly map the final implementation to the course Document Intelligence model and record its bounded adaptations.

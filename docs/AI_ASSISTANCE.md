@@ -20,3 +20,7 @@ An AI coding assistant helped read the final instructions and linked canonical a
 ## Human review still required
 
 The assistant's execution does not establish that the student personally reviewed every code path or report statement. Before submitting, Redwan should read the report, run the documented normal/exception demonstration, inspect the source boundary and classification explanation, and confirm that the account of stakeholder discovery is accurate. No formal interview, stakeholder endorsement, real-world performance or student-performed validation is invented.
+
+## Final instructor-feedback revision
+
+After receiving both original assignment reports and the professor's feedback, the assistant compared the baseline with the implementation, replaced the generic report diagram with the course Document Intelligence component model, added an explicit component-to-code mapping and correction flow, and documented why local classification and deterministic composition substitute for canonical GenAI services. The assistant recorded the narrowed authentication/audit scope rather than claiming all planned features were implemented. No runtime behavior changed during this documentation revision.
