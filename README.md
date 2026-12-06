@@ -5,7 +5,7 @@
 A source-aware workbench for a licensed contractor's single-family re-roof preparation in **Fort Lauderdale, Florida**. It classifies document text locally, builds a conditional checklist from a registered source snapshot, preserves uncertainty and requires recorded human review.
 
 - [Final Solution Design Report](docs/CEN4010_Final_Solution_Design_Report.pdf)
-- [Live prototype](https://cen4010-permit-workspace-redwan.redwana192.chatgpt.site) (owner-private hosting; use the local demonstration below for unrestricted evaluation)
+- [Live prototype](https://cen4010-permit-workspace-redwan.redwana192.chatgpt.site) (public; no sign-in required)
 - [Repository](https://github.com/redwana192/cen4010-permit-preparation)
 - [Five-minute demonstration](docs/DEMO.md)
 - [Validation evidence](evidence/model-evaluation.json)
