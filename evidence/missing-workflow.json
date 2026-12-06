@@ -1,0 +1,303 @@
+{
+  "exportedAt": "2026-12-06T15:37:54.000Z",
+  "disclosure": "Local coursework data; reviewer identity self-declared; no government submission or compliance determination.",
+  "state": {
+    "schema": 1,
+    "project": {
+      "name": "Cypress Lane re-roof",
+      "address": "100 Example Lane (synthetic)",
+      "contractor": "Example Roofing",
+      "jurisdiction": "Fort Lauderdale",
+      "permitType": "Residential re-roof",
+      "ownerBuilder": "no",
+      "buildingType": "single-family",
+      "lightweight": "no",
+      "jobCost": "12000",
+      "assessedValue": "",
+      "mitigationStage": "submission",
+      "notes": "Synthetic coursework case; no real customer record."
+    },
+    "documents": [
+      {
+        "id": "8d65e73f-84a3-4f21-b5f2-4fd5f5cfa8e2",
+        "name": "packet.txt",
+        "text": "Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "roofing",
+        "prediction": {
+          "label": "roofing",
+          "proposed": "roofing",
+          "confidence": 0.9999976547032069,
+          "margin": 0.9999964849238621,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 17
+        },
+        "addedAt": "2026-12-06T15:37:54.000Z"
+      },
+      {
+        "id": "f5e87b8f-5cfe-4751-af7b-a8f4e6496759",
+        "name": "approval.txt",
+        "text": "Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "product",
+        "prediction": {
+          "label": "product",
+          "proposed": "product",
+          "confidence": 0.9998712524210002,
+          "margin": 0.9998012747775934,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 14
+        },
+        "addedAt": "2026-12-06T15:37:54.000Z"
+      }
+    ],
+    "reviews": {},
+    "events": [
+      {
+        "id": "1f1d0692-4acc-44b6-a992-eb9375b09891",
+        "action": "association_confirmed",
+        "detail": "packet.txt: roofing -> roofing",
+        "time": "2026-12-06T15:37:54.000Z"
+      },
+      {
+        "id": "72ac952f-ca5b-4d0a-876c-b3018963aaf3",
+        "action": "association_confirmed",
+        "detail": "approval.txt: product -> product",
+        "time": "2026-12-06T15:37:54.000Z"
+      }
+    ],
+    "sourceVersion": "FTL-RPC11-2026-12-06"
+  },
+  "result": {
+    "blocked": null,
+    "errors": [],
+    "items": [
+      {
+        "id": "R1",
+        "category": "roofing",
+        "name": "Completed roofing application packet",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, roofing packet",
+        "condition": "Applies to the supported re-roof scope",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Needs review",
+        "documents": [
+          {
+            "id": "8d65e73f-84a3-4f21-b5f2-4fd5f5cfa8e2",
+            "name": "packet.txt"
+          }
+        ],
+        "review": null
+      },
+      {
+        "id": "R2",
+        "category": "product",
+        "name": "Product approval / Notice of Acceptance",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, Miami-Dade NOA",
+        "condition": "Applies to the supported re-roof scope",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Needs review",
+        "documents": [
+          {
+            "id": "f5e87b8f-5cfe-4751-af7b-a8f4e6496759",
+            "name": "approval.txt"
+          }
+        ],
+        "review": null
+      },
+      {
+        "id": "R3",
+        "category": "asbestos",
+        "name": "Asbestos responsibilities statement",
+        "basis": "S1",
+        "locator": "p1, Re-roofs (ALL), asbestos statement",
+        "condition": "Applies to the supported re-roof scope",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Missing",
+        "documents": [],
+        "review": null
+      },
+      {
+        "id": "R4",
+        "category": "equipment",
+        "name": "Rooftop equipment affidavit",
+        "basis": "S1",
+        "locator": "p1, Re-roofs (ALL), equipment affidavit",
+        "condition": "Applies to the supported re-roof scope",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Missing",
+        "documents": [],
+        "review": null
+      },
+      {
+        "id": "R5",
+        "category": "noc",
+        "name": "Notice of Commencement",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, cost condition",
+        "conditional": "cost",
+        "condition": "Job cost: $12000; compare S1 and S2 at the boundary",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Missing",
+        "documents": [],
+        "review": null
+      },
+      {
+        "id": "R6",
+        "category": "valuation",
+        "name": "Assessed building valuation",
+        "basis": "S1",
+        "locator": "p1, Single-family assessed-value condition",
+        "conditional": "value",
+        "condition": "Assessed building value: unknown; delivery stage: submission",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": null,
+        "deferred": false,
+        "issue": null,
+        "status": "Indeterminate",
+        "documents": [],
+        "review": null
+      },
+      {
+        "id": "R7",
+        "category": "mitigation",
+        "name": "Hurricane mitigation affidavit",
+        "basis": "S1",
+        "locator": "p1, Single-family assessed-value condition, options 1 and 2",
+        "conditional": "mitigation",
+        "condition": "Assessed building value: unknown; delivery stage: submission",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": null,
+        "deferred": false,
+        "issue": null,
+        "status": "Indeterminate",
+        "documents": [],
+        "review": null
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Intake agent",
+        "result": "0 input issues"
+      },
+      {
+        "agent": "Source retrieval agent",
+        "result": "2 registered sources; current"
+      },
+      {
+        "agent": "Document classification agent",
+        "result": "2 local model predictions; none auto-confirmed"
+      },
+      {
+        "agent": "Gap and conflict agent",
+        "result": "7 unresolved checklist items; 0 unassociated documents"
+      },
+      {
+        "agent": "Review gate agent",
+        "result": "Human action required"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "8d65e73f-84a3-4f21-b5f2-4fd5f5cfa8e2",
+        "label": "roofing",
+        "proposed": "roofing",
+        "confidence": 0.9999976547032069,
+        "margin": 0.9999964849238621,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 17
+      },
+      {
+        "id": "f5e87b8f-5cfe-4751-af7b-a8f4e6496759",
+        "label": "product",
+        "proposed": "product",
+        "confidence": 0.9998712524210002,
+        "margin": 0.9998012747775934,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 14
+      }
+    ],
+    "outstanding": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7"
+    ],
+    "unassociated": 0,
+    "ready": false,
+    "freshness": "current",
+    "sourceChanged": false,
+    "sourceVersion": "FTL-RPC11-2026-12-06",
+    "scope": "Candidate preparation checklist only; government approval is external."
+  }
+}

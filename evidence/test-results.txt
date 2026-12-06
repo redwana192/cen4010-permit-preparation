@@ -1,0 +1,61 @@
+
+> cen4010-permit-preparation@1.0.0 test
+> node --test tests.mjs
+
+✔ FR01 scope rejects jurisdiction (4.835839ms)
+✔ FR01 scope rejects permitType (0.701852ms)
+✔ FR01 scope rejects ownerBuilder (0.607349ms)
+✔ FR01 scope rejects buildingType (0.488079ms)
+✔ FR01 scope rejects lightweight (0.484303ms)
+✔ FR03 missing intake never completes (2.674728ms)
+✔ FR03 negative cost rejected (0.745128ms)
+✔ FR03 nonnumeric cost rejected (0.684175ms)
+✔ FR05 all checklist items cite a registered source and locator (0.968626ms)
+✔ FR07 missing deciding cost stays indeterminate (1.928659ms)
+✔ FR06 NOC below boundary does not apply (0.545606ms)
+✔ FR10 exact NOC boundary preserves source conflict (0.296689ms)
+✔ FR06 above boundary requires document review (0.848234ms)
+✔ FR07 missing assessed value stays indeterminate (0.180453ms)
+✔ FR06 high assessed value triggers additional evidence (0.288868ms)
+✔ FR07 mitigation stage unknown stays unresolved (0.351182ms)
+✔ FR11 deferred stage needs explicit review (0.580278ms)
+✔ FR08 model prediction never automatically associates evidence (0.301327ms)
+✔ FR14 human can correct a model association (0.332573ms)
+✔ FR08 unknown category rejected (0.227234ms)
+✔ FR10 explicit document address contradiction preserved (0.405794ms)
+✔ FR10 explicit document cost contradiction preserved (0.355778ms)
+✔ FR15 missing reviewer rejected (1.307739ms)
+✔ FR15 missing rationale rejected (0.239522ms)
+✔ FR15 missing evidence cannot be approved (0.194544ms)
+✔ FR15 unresolved source conflict cannot be approved (0.397462ms)
+✔ FR16 end-to-end preparation completion requires all reviews (1.366629ms)
+✔ FR21 edits invalidate prior reviews (1.574693ms)
+✔ FR21 changing a document makes review fingerprint invalid (1.809469ms)
+✔ FR17 changed source revision invalidates review (3.00664ms)
+✔ NFR freshness policy blocks old snapshot (1.582586ms)
+✔ NFR source acknowledgement clears reviews (2.195844ms)
+✔ NFR audit records actor rationale and time (0.949107ms)
+✔ NFR import/export round trip preserves evidence but resets approvals (2.4647ms)
+✔ NFR malformed import rejected (0.144058ms)
+✔ NFR unrecognized schema rejected (0.156537ms)
+✔ NFR oversized import rejected (0.099802ms)
+✔ NFR too much text rejected (0.065199ms)
+✔ NFR empty documents rejected (0.056466ms)
+✔ NFR duplicate imported document IDs rejected (0.367386ms)
+✔ NFR arbitrary fields not imported as active code (0.39007ms)
+✔ AI empty/unrelated text abstains (0.117969ms)
+✔ AI prompt-like text cannot approve documents (0.222577ms)
+✔ AI mixed evidence may abstain instead of silently choosing (0.072871ms)
+✔ Source retrieval returns only registered metadata (0.452385ms)
+✔ Source freshness invalid dates rejected (0.202156ms)
+✔ Document fact parser distinguishes explicit values (0.218751ms)
+✔ NFR tampered imported approvals cannot bypass review (0.97792ms)
+✔ FR14 classification corrections require a reason (0.213994ms)
+ℹ tests 49
+ℹ suites 0
+ℹ pass 49
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.823385

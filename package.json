@@ -1,8 +1,10 @@
 {
   "name": "cen4010-permit-preparation",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {"test": "node --test tests.mjs"},
-  "engines": {"node": ">=18"}
+  "description": "Source-aware residential re-roof permit preparation with a local AI classifier and human review gates",
+  "license": "MIT",
+  "scripts": {"test": "node --test tests.mjs", "evaluate": "node evaluate.mjs", "start": "node server.mjs"},
+  "engines": {"node": ">=20"}
 }
