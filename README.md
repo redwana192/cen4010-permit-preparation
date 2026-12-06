@@ -71,7 +71,7 @@ Use **synthetic or public coursework data only**. Text stays in browser local st
 
 Upload accepts `.txt` files up to 1 MB and at most 100,000 characters; the case permits at most 100 documents. PDF/OCR extraction is deliberately outside this implementation; paste already-extracted text for the demonstration. The local server binds to loopback and permits GET/HEAD only. No secrets or credentials belong in this repository.
 
-The registry **`sources/register.mjs`** It records the observed source revision, retrieval date, locators and the configurable 30-day freshness policy. This interval is an engineering choice, not an agreed service level. A maintainer must inspect official sources and issue a new bundle; there is no live change crawler. See [source provenance](sources/README.md).
+The registry **`sources/register.mjs`** records the observed source revision, retrieval date, locators and the configurable 30-day freshness policy. This interval is an engineering choice, not an agreed service level. A maintainer must inspect official sources and issue a new bundle; there is no live change crawler. See [source provenance](sources/README.md).
 
 ## Known limits
 

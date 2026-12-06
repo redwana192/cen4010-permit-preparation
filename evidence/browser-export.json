@@ -1,0 +1,480 @@
+{
+  "exportedAt": "2026-12-06T15:30:28.231Z",
+  "disclosure": "Local coursework data; reviewer identity self-declared; no government submission or compliance determination.",
+  "state": {
+    "schema": 1,
+    "project": {
+      "name": "Cypress Lane re-roof",
+      "address": "100 Example Lane (synthetic)",
+      "contractor": "Example Roofing",
+      "jurisdiction": "Fort Lauderdale",
+      "permitType": "Residential re-roof",
+      "ownerBuilder": "no",
+      "buildingType": "single-family",
+      "lightweight": "no",
+      "jobCost": "12000",
+      "assessedValue": "200000",
+      "mitigationStage": "submission",
+      "notes": "Synthetic coursework case; no real customer record."
+    },
+    "documents": [
+      {
+        "id": "03f85015-4999-414d-a6a6-f6a36ef59703",
+        "name": "packet.txt",
+        "text": "Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "roofing",
+        "prediction": {
+          "label": "roofing",
+          "proposed": "roofing",
+          "confidence": 0.9999976547032069,
+          "margin": 0.9999964849238621,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 17
+        },
+        "addedAt": "2026-12-06T15:29:50.004Z"
+      },
+      {
+        "id": "76226f7e-0c09-4750-94db-12f69ed6d00c",
+        "name": "approval.txt",
+        "text": "Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "product",
+        "prediction": {
+          "label": "product",
+          "proposed": "product",
+          "confidence": 0.9998712524210002,
+          "margin": 0.9998012747775934,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 14
+        },
+        "addedAt": "2026-12-06T15:29:50.005Z"
+      },
+      {
+        "id": "ff2eff77-173a-49ae-8136-36989ea9f31c",
+        "name": "environment.txt",
+        "text": "Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "asbestos",
+        "prediction": {
+          "label": "asbestos",
+          "proposed": "asbestos",
+          "confidence": 0.9993320786770703,
+          "margin": 0.9991062647052266,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 12
+        },
+        "addedAt": "2026-12-06T15:29:50.005Z"
+      },
+      {
+        "id": "584d7e36-e44b-4455-b549-c065f5cb5dee",
+        "name": "declaration.txt",
+        "text": "Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "equipment",
+        "prediction": {
+          "label": "equipment",
+          "proposed": "equipment",
+          "confidence": 0.9999594332457223,
+          "margin": 0.9999266900217771,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 14
+        },
+        "addedAt": "2026-12-06T15:29:50.005Z"
+      },
+      {
+        "id": "bd6678f6-a26e-40d8-8bd0-af979a277af7",
+        "name": "record.txt",
+        "text": "Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\nProject address: 100 Example Lane (synthetic)\nJob cost: 12000",
+        "association": "noc",
+        "prediction": {
+          "label": "noc",
+          "proposed": "noc",
+          "confidence": 0.9999014640667648,
+          "margin": 0.9998240415991185,
+          "reason": "Candidate association; human confirmation required",
+          "version": "nb-doc-v1",
+          "knownTokens": 14
+        },
+        "addedAt": "2026-12-06T15:29:50.005Z"
+      }
+    ],
+    "reviews": {
+      "R1": {
+        "reviewer": "Synthetic test reviewer",
+        "reason": "Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:02.785Z",
+        "fingerprint": "{\"project\":{\"name\":\"Cypress Lane re-roof\",\"address\":\"100 Example Lane (synthetic)\",\"contractor\":\"Example Roofing\",\"jurisdiction\":\"Fort Lauderdale\",\"permitType\":\"Residential re-roof\",\"ownerBuilder\":\"no\",\"buildingType\":\"single-family\",\"lightweight\":\"no\",\"jobCost\":\"12000\",\"assessedValue\":\"200000\",\"mitigationStage\":\"submission\",\"notes\":\"Synthetic coursework case; no real customer record.\"},\"documents\":[{\"id\":\"03f85015-4999-414d-a6a6-f6a36ef59703\",\"text\":\"Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"roofing\"},{\"id\":\"76226f7e-0c09-4750-94db-12f69ed6d00c\",\"text\":\"Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"product\"},{\"id\":\"ff2eff77-173a-49ae-8136-36989ea9f31c\",\"text\":\"Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"asbestos\"},{\"id\":\"584d7e36-e44b-4455-b549-c065f5cb5dee\",\"text\":\"Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"equipment\"},{\"id\":\"bd6678f6-a26e-40d8-8bd0-af979a277af7\",\"text\":\"Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"noc\"}],\"version\":\"FTL-RPC11-2026-12-06\"}"
+      },
+      "R2": {
+        "reviewer": "Synthetic test reviewer",
+        "reason": "Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:03.050Z",
+        "fingerprint": "{\"project\":{\"name\":\"Cypress Lane re-roof\",\"address\":\"100 Example Lane (synthetic)\",\"contractor\":\"Example Roofing\",\"jurisdiction\":\"Fort Lauderdale\",\"permitType\":\"Residential re-roof\",\"ownerBuilder\":\"no\",\"buildingType\":\"single-family\",\"lightweight\":\"no\",\"jobCost\":\"12000\",\"assessedValue\":\"200000\",\"mitigationStage\":\"submission\",\"notes\":\"Synthetic coursework case; no real customer record.\"},\"documents\":[{\"id\":\"03f85015-4999-414d-a6a6-f6a36ef59703\",\"text\":\"Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"roofing\"},{\"id\":\"76226f7e-0c09-4750-94db-12f69ed6d00c\",\"text\":\"Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"product\"},{\"id\":\"ff2eff77-173a-49ae-8136-36989ea9f31c\",\"text\":\"Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"asbestos\"},{\"id\":\"584d7e36-e44b-4455-b549-c065f5cb5dee\",\"text\":\"Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"equipment\"},{\"id\":\"bd6678f6-a26e-40d8-8bd0-af979a277af7\",\"text\":\"Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"noc\"}],\"version\":\"FTL-RPC11-2026-12-06\"}"
+      },
+      "R3": {
+        "reviewer": "Synthetic test reviewer",
+        "reason": "Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:03.332Z",
+        "fingerprint": "{\"project\":{\"name\":\"Cypress Lane re-roof\",\"address\":\"100 Example Lane (synthetic)\",\"contractor\":\"Example Roofing\",\"jurisdiction\":\"Fort Lauderdale\",\"permitType\":\"Residential re-roof\",\"ownerBuilder\":\"no\",\"buildingType\":\"single-family\",\"lightweight\":\"no\",\"jobCost\":\"12000\",\"assessedValue\":\"200000\",\"mitigationStage\":\"submission\",\"notes\":\"Synthetic coursework case; no real customer record.\"},\"documents\":[{\"id\":\"03f85015-4999-414d-a6a6-f6a36ef59703\",\"text\":\"Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"roofing\"},{\"id\":\"76226f7e-0c09-4750-94db-12f69ed6d00c\",\"text\":\"Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"product\"},{\"id\":\"ff2eff77-173a-49ae-8136-36989ea9f31c\",\"text\":\"Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"asbestos\"},{\"id\":\"584d7e36-e44b-4455-b549-c065f5cb5dee\",\"text\":\"Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"equipment\"},{\"id\":\"bd6678f6-a26e-40d8-8bd0-af979a277af7\",\"text\":\"Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"noc\"}],\"version\":\"FTL-RPC11-2026-12-06\"}"
+      },
+      "R4": {
+        "reviewer": "Synthetic test reviewer",
+        "reason": "Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:04.600Z",
+        "fingerprint": "{\"project\":{\"name\":\"Cypress Lane re-roof\",\"address\":\"100 Example Lane (synthetic)\",\"contractor\":\"Example Roofing\",\"jurisdiction\":\"Fort Lauderdale\",\"permitType\":\"Residential re-roof\",\"ownerBuilder\":\"no\",\"buildingType\":\"single-family\",\"lightweight\":\"no\",\"jobCost\":\"12000\",\"assessedValue\":\"200000\",\"mitigationStage\":\"submission\",\"notes\":\"Synthetic coursework case; no real customer record.\"},\"documents\":[{\"id\":\"03f85015-4999-414d-a6a6-f6a36ef59703\",\"text\":\"Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"roofing\"},{\"id\":\"76226f7e-0c09-4750-94db-12f69ed6d00c\",\"text\":\"Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"product\"},{\"id\":\"ff2eff77-173a-49ae-8136-36989ea9f31c\",\"text\":\"Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"asbestos\"},{\"id\":\"584d7e36-e44b-4455-b549-c065f5cb5dee\",\"text\":\"Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"equipment\"},{\"id\":\"bd6678f6-a26e-40d8-8bd0-af979a277af7\",\"text\":\"Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"noc\"}],\"version\":\"FTL-RPC11-2026-12-06\"}"
+      },
+      "R5": {
+        "reviewer": "Synthetic test reviewer",
+        "reason": "Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:04.665Z",
+        "fingerprint": "{\"project\":{\"name\":\"Cypress Lane re-roof\",\"address\":\"100 Example Lane (synthetic)\",\"contractor\":\"Example Roofing\",\"jurisdiction\":\"Fort Lauderdale\",\"permitType\":\"Residential re-roof\",\"ownerBuilder\":\"no\",\"buildingType\":\"single-family\",\"lightweight\":\"no\",\"jobCost\":\"12000\",\"assessedValue\":\"200000\",\"mitigationStage\":\"submission\",\"notes\":\"Synthetic coursework case; no real customer record.\"},\"documents\":[{\"id\":\"03f85015-4999-414d-a6a6-f6a36ef59703\",\"text\":\"Roofing application packet. Re-roof replacement scope, roof area, existing and proposed roof system. Contractor Example Roofing.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"roofing\"},{\"id\":\"76226f7e-0c09-4750-94db-12f69ed6d00c\",\"text\":\"Miami Dade product approval notice of acceptance. Manufacturer roof assembly specification and installation limits.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"product\"},{\"id\":\"ff2eff77-173a-49ae-8136-36989ea9f31c\",\"text\":\"Asbestos responsibilities statement. Responsible party acknowledges environmental notification and removal obligations.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"asbestos\"},{\"id\":\"584d7e36-e44b-4455-b549-c065f5cb5dee\",\"text\":\"Rooftop equipment affidavit. Contractor declaration of mechanical equipment mounted on roof and equipment supports.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"equipment\"},{\"id\":\"bd6678f6-a26e-40d8-8bd0-af979a277af7\",\"text\":\"Recorded notice of commencement. County clerk instrument number, owner, contractor and property description.\\nProject address: 100 Example Lane (synthetic)\\nJob cost: 12000\",\"association\":\"noc\"}],\"version\":\"FTL-RPC11-2026-12-06\"}"
+      }
+    },
+    "events": [
+      {
+        "id": "fefaf764-e40d-4c23-94ae-52edab5f9d07",
+        "action": "association_confirmed",
+        "detail": "packet.txt: roofing",
+        "time": "2026-12-06T15:29:55.121Z"
+      },
+      {
+        "id": "7ad6ceff-19e7-4d8b-9e16-20958536eb09",
+        "action": "association_confirmed",
+        "detail": "approval.txt: product",
+        "time": "2026-12-06T15:29:55.400Z"
+      },
+      {
+        "id": "26927d20-9182-42ad-bcfb-cccd012bdc84",
+        "action": "association_confirmed",
+        "detail": "environment.txt: asbestos",
+        "time": "2026-12-06T15:29:55.670Z"
+      },
+      {
+        "id": "d3aa012a-7755-4f37-a932-1014d7ae8b47",
+        "action": "association_confirmed",
+        "detail": "declaration.txt: equipment",
+        "time": "2026-12-06T15:29:55.950Z"
+      },
+      {
+        "id": "4f91e35d-9021-4640-975a-b095eaaa564b",
+        "action": "association_confirmed",
+        "detail": "record.txt: noc",
+        "time": "2026-12-06T15:29:56.218Z"
+      },
+      {
+        "id": "8cb88c62-50fc-49d7-9c8f-4d42d6edae14",
+        "action": "item_reviewed",
+        "detail": "R1 by Synthetic test reviewer: Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:02.785Z"
+      },
+      {
+        "id": "6f641e03-f1aa-435d-b172-42854201a837",
+        "action": "item_reviewed",
+        "detail": "R2 by Synthetic test reviewer: Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:03.050Z"
+      },
+      {
+        "id": "76c80df9-6df1-4e5c-ad2d-28adf74b7ddd",
+        "action": "item_reviewed",
+        "detail": "R3 by Synthetic test reviewer: Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:03.332Z"
+      },
+      {
+        "id": "d78d95a8-e588-4e08-8430-28edd459a3f9",
+        "action": "item_reviewed",
+        "detail": "R4 by Synthetic test reviewer: Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:04.600Z"
+      },
+      {
+        "id": "5e5d723d-0a56-4ad5-9e0e-cdbc3762c009",
+        "action": "item_reviewed",
+        "detail": "R5 by Synthetic test reviewer: Inspected synthetic text, source locator and project facts for this demonstration.",
+        "time": "2026-12-06T15:30:04.665Z"
+      }
+    ],
+    "sourceVersion": "FTL-RPC11-2026-12-06"
+  },
+  "result": {
+    "blocked": null,
+    "errors": [],
+    "items": [
+      {
+        "id": "R1",
+        "category": "roofing",
+        "name": "Completed roofing application packet",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, roofing packet",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Reviewed",
+        "documents": [
+          {
+            "id": "03f85015-4999-414d-a6a6-f6a36ef59703",
+            "name": "packet.txt"
+          }
+        ],
+        "review": {
+          "reviewer": "Synthetic test reviewer",
+          "time": "2026-12-06T15:30:02.785Z",
+          "reason": "Inspected synthetic text, source locator and project facts for this demonstration."
+        }
+      },
+      {
+        "id": "R2",
+        "category": "product",
+        "name": "Product approval / Notice of Acceptance",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, Miami-Dade NOA",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Reviewed",
+        "documents": [
+          {
+            "id": "76226f7e-0c09-4750-94db-12f69ed6d00c",
+            "name": "approval.txt"
+          }
+        ],
+        "review": {
+          "reviewer": "Synthetic test reviewer",
+          "time": "2026-12-06T15:30:03.050Z",
+          "reason": "Inspected synthetic text, source locator and project facts for this demonstration."
+        }
+      },
+      {
+        "id": "R3",
+        "category": "asbestos",
+        "name": "Asbestos responsibilities statement",
+        "basis": "S1",
+        "locator": "p1, Re-roofs (ALL), asbestos statement",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Reviewed",
+        "documents": [
+          {
+            "id": "ff2eff77-173a-49ae-8136-36989ea9f31c",
+            "name": "environment.txt"
+          }
+        ],
+        "review": {
+          "reviewer": "Synthetic test reviewer",
+          "time": "2026-12-06T15:30:03.332Z",
+          "reason": "Inspected synthetic text, source locator and project facts for this demonstration."
+        }
+      },
+      {
+        "id": "R4",
+        "category": "equipment",
+        "name": "Rooftop equipment affidavit",
+        "basis": "S1",
+        "locator": "p1, Re-roofs (ALL), equipment affidavit",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Reviewed",
+        "documents": [
+          {
+            "id": "584d7e36-e44b-4455-b549-c065f5cb5dee",
+            "name": "declaration.txt"
+          }
+        ],
+        "review": {
+          "reviewer": "Synthetic test reviewer",
+          "time": "2026-12-06T15:30:04.600Z",
+          "reason": "Inspected synthetic text, source locator and project facts for this demonstration."
+        }
+      },
+      {
+        "id": "R5",
+        "category": "noc",
+        "name": "Notice of Commencement",
+        "basis": "S1",
+        "locator": "p1, Minimum Plan Submittal, cost condition",
+        "conditional": "cost",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": true,
+        "deferred": false,
+        "issue": null,
+        "status": "Reviewed",
+        "documents": [
+          {
+            "id": "bd6678f6-a26e-40d8-8bd0-af979a277af7",
+            "name": "record.txt"
+          }
+        ],
+        "review": {
+          "reviewer": "Synthetic test reviewer",
+          "time": "2026-12-06T15:30:04.665Z",
+          "reason": "Inspected synthetic text, source locator and project facts for this demonstration."
+        }
+      },
+      {
+        "id": "R6",
+        "category": "valuation",
+        "name": "Assessed building valuation",
+        "basis": "S1",
+        "locator": "p1, Single-family assessed-value condition",
+        "conditional": "value",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": false,
+        "deferred": false,
+        "issue": null,
+        "status": "Not applicable",
+        "documents": [],
+        "review": null
+      },
+      {
+        "id": "R7",
+        "category": "mitigation",
+        "name": "Hurricane mitigation affidavit",
+        "basis": "S1",
+        "locator": "p1, Single-family assessed-value condition, options 1 and 2",
+        "conditional": "mitigation",
+        "source": {
+          "id": "S1",
+          "title": "Fort Lauderdale Roof Permit Checklist",
+          "revision": "RPC Rev 11, 2024-02-22",
+          "url": "https://www.fortlauderdale.gov/files/assets/public/v/1/development-services/documents/roof_permit_checklist_r11.pdf",
+          "locator": "Page 1, Minimum Plan Submittal / Re-roofs",
+          "note": "Checklist is expressly non-exhaustive."
+        },
+        "applies": false,
+        "deferred": false,
+        "issue": null,
+        "status": "Not applicable",
+        "documents": [],
+        "review": null
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Intake agent",
+        "result": "0 input issues"
+      },
+      {
+        "agent": "Source retrieval agent",
+        "result": "2 registered sources; current"
+      },
+      {
+        "agent": "Document classification agent",
+        "result": "5 local model predictions; none auto-confirmed"
+      },
+      {
+        "agent": "Gap and conflict agent",
+        "result": "0 unresolved checklist items; 0 unassociated documents"
+      },
+      {
+        "agent": "Review gate agent",
+        "result": "Internal review complete"
+      }
+    ],
+    "predictions": [
+      {
+        "id": "03f85015-4999-414d-a6a6-f6a36ef59703",
+        "label": "roofing",
+        "proposed": "roofing",
+        "confidence": 0.9999976547032069,
+        "margin": 0.9999964849238621,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 17
+      },
+      {
+        "id": "76226f7e-0c09-4750-94db-12f69ed6d00c",
+        "label": "product",
+        "proposed": "product",
+        "confidence": 0.9998712524210002,
+        "margin": 0.9998012747775934,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 14
+      },
+      {
+        "id": "ff2eff77-173a-49ae-8136-36989ea9f31c",
+        "label": "asbestos",
+        "proposed": "asbestos",
+        "confidence": 0.9993320786770703,
+        "margin": 0.9991062647052266,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 12
+      },
+      {
+        "id": "584d7e36-e44b-4455-b549-c065f5cb5dee",
+        "label": "equipment",
+        "proposed": "equipment",
+        "confidence": 0.9999594332457223,
+        "margin": 0.9999266900217771,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 14
+      },
+      {
+        "id": "bd6678f6-a26e-40d8-8bd0-af979a277af7",
+        "label": "noc",
+        "proposed": "noc",
+        "confidence": 0.9999014640667648,
+        "margin": 0.9998240415991185,
+        "reason": "Candidate association; human confirmation required",
+        "version": "nb-doc-v1",
+        "knownTokens": 14
+      }
+    ],
+    "outstanding": [],
+    "unassociated": 0,
+    "ready": true,
+    "freshness": "current",
+    "sourceChanged": false,
+    "sourceVersion": "FTL-RPC11-2026-12-06",
+    "scope": "Candidate preparation checklist only; government approval is external."
+  }
+}

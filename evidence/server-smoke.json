@@ -1,0 +1,42 @@
+[
+  {
+    "path": "/",
+    "method": "GET",
+    "expected": 200,
+    "actual": 200,
+    "contentType": "text/html; charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/model.mjs",
+    "method": "GET",
+    "expected": 200,
+    "actual": 200,
+    "contentType": "text/javascript; charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/.env",
+    "method": "GET",
+    "expected": 403,
+    "actual": 403,
+    "contentType": null,
+    "passed": true
+  },
+  {
+    "path": "/",
+    "method": "POST",
+    "expected": 405,
+    "actual": 405,
+    "contentType": null,
+    "passed": true
+  },
+  {
+    "path": "/missing",
+    "method": "GET",
+    "expected": 404,
+    "actual": 404,
+    "contentType": null,
+    "passed": true
+  }
+]
